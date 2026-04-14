@@ -1,4 +1,6 @@
 <script lang="ts">
+  let { currentView = $bindable<string>() } = $props();
+
   let formData = $state({
     username: '',
     email: '',
